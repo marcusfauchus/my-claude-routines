@@ -1,0 +1,24 @@
+name: Daily AI Tech Briefing
+
+on:
+  schedule:
+    # Runs every weekday at 7:00 AM UTC (adjust timezone offset as needed)
+    - cron: '0 7 * * 1-5'
+  workflow_dispatch: # allow manual trigger from GitHub Actions UI
+
+jobs:
+  send-briefing:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Run Daily AI Briefing
+        uses: anthropics/claude-code-action@beta
+        with:
+          prompt_file: routines/daily-ai-briefing.md
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+        env:
+          # Slack MCP credentials so Claude can send the DM
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_TEAM_ID: ${{ secrets.SLACK_TEAM_ID }}
