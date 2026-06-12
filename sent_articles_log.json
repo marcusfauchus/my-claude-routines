@@ -1,0 +1,84 @@
+{
+  "sent_articles": [
+    {
+      "date": "2026-06-12",
+      "articles": [
+        {
+          "title": "OpenAI Enterprise Models Now Available on Oracle Cloud",
+          "url": "https://www.buildfastwithai.com/blogs/ai-news-today-june-11-2026",
+          "category": "AI Technology"
+        },
+        {
+          "title": "Anthropic Confidentially Files S-1 at ~$965B Valuation",
+          "url": "https://www.crescendo.ai/news/latest-ai-news-and-updates",
+          "category": "AI Technology"
+        },
+        {
+          "title": "Trump Signs AI Innovation & Security Executive Order",
+          "url": "https://www.buildfastwithai.com/blogs/ai-news-today-june-11-2026",
+          "category": "AI Technology"
+        },
+        {
+          "title": "Meta Cuts 8,000 Jobs, Pivots Hard to AI",
+          "url": "https://www.crescendo.ai/news/latest-ai-news-and-updates",
+          "category": "AI Technology"
+        },
+        {
+          "title": "Anthropic Releases Claude Fable 5 & Opus 4.8",
+          "url": "https://llm-stats.com/llm-updates",
+          "category": "AI Technology"
+        },
+        {
+          "title": "Microsoft & Google Challenge Anthropic/OpenAI in AI Coding Models",
+          "url": "https://www.cnbc.com/2026/06/01/microsoft-and-google-take-on-anthropic-and-openai-in-ai-coding-models.html",
+          "category": "AI Technology"
+        },
+        {
+          "title": "Cadence + NVIDIA Partner on Robotics Sim-to-Real Gap",
+          "url": "https://www.crescendo.ai/news/latest-ai-news-and-updates",
+          "category": "AI Technology"
+        },
+        {
+          "title": "Tomorrow.io Raises $35M Series F for AI Weather Satellites",
+          "url": "https://techstartups.com/2026/06/09/venture-capital-startup-funding-roundup-june-9-2026-2/",
+          "category": "Climate Tech VC"
+        },
+        {
+          "title": "Texture Raises $12.5M Series A for Energy Grid OS",
+          "url": "https://netzeroinsights.com/resources/the-latest-climate-tech-deals-and-funds-33/",
+          "category": "Climate Tech VC"
+        },
+        {
+          "title": "Skyfora Raises 6.5M EUR Series A for Weather IoT Analytics",
+          "url": "https://techstartups.com/2026/06/09/venture-capital-startup-funding-roundup-june-9-2026-2/",
+          "category": "Climate Tech VC"
+        },
+        {
+          "title": "Evotrex Raises $30M Series A for Off-Grid EV Trailers",
+          "url": "https://techstartups.com/2026/06/09/venture-capital-startup-funding-roundup-june-9-2026-2/",
+          "category": "Climate Tech VC"
+        },
+        {
+          "title": "Record Climate Fund Closes: 179 Funds Raised $92B in 2025",
+          "url": "https://www.sightlineclimate.com/research/40-5bn-and-8-uptick-as-power-demand-drives-25-investment",
+          "category": "Climate Tech VC"
+        },
+        {
+          "title": "Fervo Energy IPO: $1.89B Raised, $12.4B Market Cap",
+          "url": "https://techcrunch.com/2026/05/13/geothermal-startup-fervo-energy-pops-33-in-ipo-debut-fueled-by-ai-data-center-demand/",
+          "category": "Climate Tech IPO/M&A"
+        },
+        {
+          "title": "X-energy Nuclear IPO Raises $1B",
+          "url": "https://techcrunch.com/2026/04/24/nuclear-startup-x-energy-raises-1b-in-data-center-driven-ipo/",
+          "category": "Climate Tech IPO/M&A"
+        },
+        {
+          "title": "Dcycle Acquires ESG-X for AI-Driven Sustainability Reporting",
+          "url": "https://sustainabletechpartner.com/news/ma-list-whos-buying-carbon-accounting-and-sustainability-software-companies/",
+          "category": "Climate Tech IPO/M&A"
+        }
+      ]
+    }
+  ]
+}
