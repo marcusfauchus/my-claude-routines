@@ -1,0 +1,84 @@
+{
+  "sent": [
+    {
+      "date": "2026-06-27",
+      "articles": [
+        {
+          "title": "OpenAI Launches GPT-5.6 (Sol/Terra/Luna) Despite US Gov Delay Request",
+          "url": "https://www.investing.com/news/stock-market-news/openai-defers-public-rollout-of-gpt56-as-us-seeks-early-access-to-frontier-ai-models-4763243",
+          "category": "AI Technology"
+        },
+        {
+          "title": "Google Gemini 2.5 Pro Deep Think Tops Science & Reasoning Benchmarks",
+          "url": "https://www.essamamdani.com/blog/june-2026-ai-model-flood-gpt-gemini-claude",
+          "category": "AI Technology"
+        },
+        {
+          "title": "Google, Microsoft & 9 Partners Launch ARD — Open Spec for AI Agent Discovery",
+          "url": "https://softmaxdata.com/blog/what-the-heck-is-ard-why-anthropic-and-openai-are-not-in-it/",
+          "category": "AI Technology"
+        },
+        {
+          "title": "NVIDIA Opens AI Agent Toolkit to 16 Enterprise Partners",
+          "url": "https://nvidianews.nvidia.com/news/ai-agents",
+          "category": "AI Technology"
+        },
+        {
+          "title": "Gartner: AI Agent Software Spend to Hit $206.5B in 2026, Up 139% YoY",
+          "url": "https://paul-okhrem.com/enterprise-ai-agents-statistics-2026/",
+          "category": "AI Technology"
+        },
+        {
+          "title": "Big Tech Sheds $2.7 Trillion in June as AI ROI Scrutiny Intensifies",
+          "url": "https://finance.yahoo.com/markets/article/big-techs-27-trillion-ai-bill-comes-due-chart-of-the-day-100000100.html",
+          "category": "AI Technology"
+        },
+        {
+          "title": "Climate Tech on Pace for $39.8B in 2026; AI-Enabled Solutions Take 28% of Capital",
+          "url": "https://www.svb.com/trends-insights/reports/future-of-climate-tech/",
+          "category": "Climate Tech VC"
+        },
+        {
+          "title": "Holocene Closes Southern Africa's First Dedicated Climate VC Fund",
+          "url": "https://scouts.yutori.com/inbox/8ed8c135-5e71-46b0-9494-185176cc867a",
+          "category": "Climate Tech VC"
+        },
+        {
+          "title": "Ardian Launches €100M Nature-Based Solutions Fund (Averrhoa NBS)",
+          "url": "https://netzeroinsights.com/resources/the-latest-climate-tech-deals-and-funds-33/",
+          "category": "Climate Tech VC"
+        },
+        {
+          "title": "Twelve Opens First US Commercial E-Jet SAF Plant (AirPlant One) — $645M Raised",
+          "url": "https://trellis.net/list/climate-tech-startups-to-watch-in-2026/",
+          "category": "Climate Tech Investments"
+        },
+        {
+          "title": "Companion.energy Raises €7.8M Seed for Industrial Energy Optimization",
+          "url": "https://netzeroinsights.com/resources/the-latest-climate-tech-deals-and-funds-33/",
+          "category": "Climate Tech Investments"
+        },
+        {
+          "title": "Bloomberg BNEF 2026 Pioneer Awards: 12 Startups Shaping the $2.3T Energy Transition",
+          "url": "https://www.bloomberg.com/features/2026-green-tech-startups-bnef-pioneer-award-winners/",
+          "category": "Climate Tech Investments"
+        },
+        {
+          "title": "X-Energy IPO: $1.1B Raised on Nasdaq (XE), $11.5B Market Cap",
+          "url": "https://efifoundation.org/energy-innovation-project-analysis/fervo-and-x-energy-how-federal-support-powered-clean-firm-ipo-successes/",
+          "category": "Climate Tech M&A/IPO"
+        },
+        {
+          "title": "Fervo Energy (FRVO) IPO: +33% Day-One Pop, Now $12.4B Market Cap",
+          "url": "https://techcrunch.com/2026/05/13/geothermal-startup-fervo-energy-pops-33-in-ipo-debut-fueled-by-ai-data-center-demand/",
+          "category": "Climate Tech M&A/IPO"
+        },
+        {
+          "title": "MIT Tech Review: Climate Tech IPO Window 'Finally Cracking Open'",
+          "url": "https://www.technologyreview.com/2026/05/28/1138067/climate-tech-ipos/",
+          "category": "Climate Tech M&A/IPO"
+        }
+      ]
+    }
+  ]
+}
