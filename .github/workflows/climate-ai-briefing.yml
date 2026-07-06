@@ -1,0 +1,27 @@
+name: Climate & AI Tech Briefing
+
+on:
+  schedule:
+    # Runs daily at 8:00 AM UTC
+    - cron: '0 8 * * *'
+  workflow_dispatch: # allow manual trigger from GitHub Actions UI
+
+permissions:
+  contents: write # needed so Claude can commit/push the sent-articles state file
+
+jobs:
+  send-briefing:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Run Climate & AI Tech Briefing
+        uses: anthropics/claude-code-action@beta
+        with:
+          prompt_file: routines/climate-ai-briefing.md
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+        env:
+          # Slack MCP credentials so Claude can send the DM
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SLACK_TEAM_ID: ${{ secrets.SLACK_TEAM_ID }}

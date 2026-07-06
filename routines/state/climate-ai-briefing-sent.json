@@ -1,0 +1,65 @@
+{
+  "description": "Tracks articles already sent in the Climate & AI Tech Briefing routine to prevent repeats across runs. Before compiling a new briefing, check candidate article URLs against this list; after sending, append the newly sent URLs.",
+  "sent": [
+    {
+      "url": "https://news.un.org/en/story/2026/07/1167862",
+      "headline": "UN Global Dialogue on AI Governance opens in Geneva",
+      "sent_date": "2026-07-06"
+    },
+    {
+      "url": "https://www.fool.com/investing/2026/07/05/micron-stock-good-news-wall-street-nvidia-jensen/",
+      "headline": "Jensen Huang: AI memory-chip shortage to persist for years, Micron surges",
+      "sent_date": "2026-07-06"
+    },
+    {
+      "url": "https://aitoolsrecap.com/Blog/ai-news-july-5-2026",
+      "headline": "xAI's Grok 5 confirmed delayed, still training",
+      "sent_date": "2026-07-06"
+    },
+    {
+      "url": "https://www.banklesstimes.com/articles/2026/07/03/anthropic-moves-to-block-chinese-firms-using-claude-via-offshore-workarounds/",
+      "headline": "Anthropic closes loopholes letting Chinese firms access Claude",
+      "sent_date": "2026-07-06"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/07/02/openai-proposes-us-government-own-5percent-stake-to-address-political-blowback.html",
+      "headline": "OpenAI proposes giving US government a 5% equity stake",
+      "sent_date": "2026-07-06"
+    },
+    {
+      "url": "https://www.esgtoday.com/isometric-raises-40-million-to-expand-industrial-certification-platform-beyond-carbon-markets/",
+      "headline": "Isometric raises $40M Series A to expand AI carbon-certification platform",
+      "sent_date": "2026-07-06"
+    },
+    {
+      "url": "https://www.eu-startups.com/2026/07/danish-climate-vc-climentum-capital-launches-fund-ii-with-e60-million-first-close/",
+      "headline": "Climentum Capital launches Fund II with €60M first close",
+      "sent_date": "2026-07-06"
+    },
+    {
+      "url": "https://impactalpha.com/gaussion-lands-28-million-to-speed-battery-charging-and-boost-performance/",
+      "headline": "Gaussion raises £21M ($28M) to speed EV battery charging",
+      "sent_date": "2026-07-06"
+    },
+    {
+      "url": "https://impactalpha.com/the-weeks-dealflow-july-3-2026/",
+      "headline": "ImpactAlpha Week's Dealflow July 3, 2026 (Alecta/responsAbility, Catalyst Fund, InSoil, EQON)",
+      "sent_date": "2026-07-06"
+    },
+    {
+      "url": "https://www.investing.com/news/company-news/general-fusions-merger-with-spac-gets-sec-approval-93CH-4742105",
+      "headline": "General Fusion's ~$1B SPAC merger goes to shareholder vote",
+      "sent_date": "2026-07-06"
+    },
+    {
+      "url": "https://www.esgdive.com/news/kkr-to-buy-edf-power-solutions-north-american-operations-for-42b/824374/",
+      "headline": "KKR to acquire EDF Power Solutions' North American operations for $4.2B",
+      "sent_date": "2026-07-06"
+    },
+    {
+      "url": "https://techcrunch.com/2026/07/01/lime-begins-life-as-a-public-company-after-years-of-uncertainty/",
+      "headline": "Lime prices IPO, debuts as public company",
+      "sent_date": "2026-07-06"
+    }
+  ]
+}
