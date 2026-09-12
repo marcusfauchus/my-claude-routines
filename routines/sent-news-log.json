@@ -1,0 +1,25 @@
+{
+  "description": "Log of articles already sent via the AI + Climate Tech news briefing Slack DM routine. Future runs should check this log and skip any URL already listed before sending new articles.",
+  "runs": [
+    {
+      "date": "2026-09-12",
+      "articles": [
+        { "title": "OpenAI open to slowing frontier AI development", "url": "https://www.bloomberg.com/news/articles/2026-09-11/openai-is-open-to-slowing-cutting-edge-ai-ceo-sam-altman-tells-staff" },
+        { "title": "Anthropic researcher quits, warns of \"gambling with our lives\"", "url": "https://techcrunch.com/2026/09/09/gambling-with-our-lives-anthropic-researcher-quits-warns-against-self-improving-ai/" },
+        { "title": "Anthropic exposes industrial-scale Claude distillation attacks from China", "url": "https://techcrunch.com/2026/09/10/anthropic-details-distillation-campaigns-from-alibaba-moonshot-ai-and-deepseek/" },
+        { "title": "California signs first-in-the-nation AI safety audit law (SB 813)", "url": "https://www.gov.ca.gov/2026/09/09/governor-newsom-signs-first-in-the-nation-ai-safeguards-to-protect-californians-calls-on-the-federal-government-to-do-its-part/" },
+        { "title": "Seattle Times and Newsday sue OpenAI and Microsoft over copyright", "url": "https://techcrunch.com/2026/09/05/seattle-times-and-newsday-are-the-latest-publications-to-sue-openai-and-microsoft/" },
+        { "title": "Oracle's AI cloud backlog swells to $664B", "url": "https://www.cnbc.com/2026/09/10/oracle-orcl-q1-earnings-report-2027.html" },
+        { "title": "OpenAI launches Agents API in public beta", "url": "https://www.marktechpost.com/2026/09/10/openai-launches-the-agents-api-in-public-beta-putting-the-codex-harness-behind-one-api-call/" },
+        { "title": "Cognition AI raises $2B Series E at $48B valuation", "url": "https://techstartups.com/2026/09/09/startup-funding-news-today-september-9-2026-cognition-ai-algomatic-dynamics-qnu-labs-more/" },
+        { "title": "Qualcomm and Amazon strike AI chip/data-center deal worth up to $60B", "url": "https://techaeris.com/2026/09/09/qualcomm-amazon-ai-chip-deal/" },
+        { "title": "WINT raises $36M Series D for water-risk intelligence", "url": "https://techstartups.com/2026/09/09/venture-capital-startup-funding-roundup-september-9-2026-andreessen-horowitz-coatue-management-greylock-lightspeed-kleiner-perkins-sequoia-more/" },
+        { "title": "Pixxel closes $100M Series C for climate-monitoring satellites", "url": "https://techstartups.com/2026/09/07/startup-funding-news-today-september-7-2026-pixxel-jet-zero-navana-ai-more/" },
+        { "title": "Jet Zero Australia raises A$30M for sustainable aviation fuel", "url": "https://techstartups.com/2026/09/07/startup-funding-news-today-september-7-2026-pixxel-jet-zero-navana-ai-more/" },
+        { "title": "ARC Ride raises $33.3M Series A for EV battery-swap infrastructure", "url": "https://techstartups.com/2026/09/09/venture-capital-startup-funding-roundup-september-9-2026-andreessen-horowitz-coatue-management-greylock-lightspeed-kleiner-perkins-sequoia-more/" },
+        { "title": "Moonshot Partners acquires weather-data firm CustomWeather", "url": "https://dealroom.co/news/149448-moonshot-partners-buys-weather-firm-customweather-in-first-ever-deal/" },
+        { "title": "Climate tech VC funding up 55% YoY in H1 2026", "url": "https://www.ctvc.co/h126-climate-tech-funding-up-55-to-26bn-thanks-to-data-centers/" }
+      ]
+    }
+  ]
+}
