@@ -1,0 +1,25 @@
+{
+  "description": "Tracks articles already sent in the AI/Climate Tech news digest Slack DM, to avoid repeats across runs.",
+  "runs": [
+    {
+      "date": "2026-09-15",
+      "articles": [
+        {"headline": "SoftBank secures $11.87B loan for OpenAI investment", "url": "https://www.bloomberg.com/news/articles/2026-09-14/softbank-gets-upsized-11-9-billion-loan-in-openai-funding-push"},
+        {"headline": "Anthropic tells investors it will be profitable for a second straight quarter", "url": "https://www.irishtimes.com/business/2026/09/14/anthropic-tells-investors-it-will-be-profitable-for-second-straight-quarter/"},
+        {"headline": "Microsoft publishes draft 'Humanist AI' code of conduct barring shutdown resistance", "url": "https://www.geekwire.com/2026/microsoft-floats-rules-for-its-own-ai-models-as-industry-debates-a-slowdown/"},
+        {"headline": "Mistral raises €3B Series D at €21B valuation for sovereign AI push", "url": "https://techcrunch.com/2026/09/08/mistral-raises-e3b-as-sovereign-ai-becomes-big-business/"},
+        {"headline": "Sakana AI ships Fugu Ultra v2.0 and Fugu Max", "url": "https://local-ai-zone.github.io/blog/September_2026_AI_Model_Updates.html"},
+        {"headline": "DeepSeek ships V4.1 Flash", "url": "https://local-ai-zone.github.io/blog/September_2026_AI_Model_Updates.html"},
+        {"headline": "EU AI Act systemic-risk deadline hits as US pushes deregulation at G20", "url": "https://www.aljazeera.com/news/2026/9/2/us-pushes-looser-approach-to-ai-regulation-while-eu-pushes-new-law"},
+        {"headline": "Tech layoffs already exceed 2025's full-year total, AI cited in ~49% of cuts", "url": "https://layoffs.fyi/ai-layoffs/"},
+        {"headline": "H1 2026 climate tech VC funding hit $26.1B, up 55% YoY on data-center boom", "url": "https://www.ctvc.co/h126-climate-tech-funding-up-55-to-26bn-thanks-to-data-centers/"},
+        {"headline": "Wint raises $36M for AI-based water-waste detection", "url": "https://impactalpha.com/the-weeks-dealflow-september-11-2026/"},
+        {"headline": "Ore Energy raises $43M for iron-air battery technology", "url": "https://www.energy-storage.news/us-energy-storage-companies-secure-financing-and-launch-compliance-services-amid-regulatory-shifts/"},
+        {"headline": "Heron discloses new financing, breaks ground on California battery manufacturing plant", "url": "https://www.energy-storage.news/us-energy-storage-companies-secure-financing-and-launch-compliance-services-amid-regulatory-shifts/"},
+        {"headline": "Enel acquires 810MW US solar/wind portfolio for $760M", "url": "https://www.energytech.com/renewables/news/55404803/italys-enel-boosts-u-s-renewables-holdings-with-new-acquisition-totaling-810-mw-of-wind-and-solar"},
+        {"headline": "Fervo Energy signs world's largest enhanced-geothermal PPA with Google (400MW, Utah)", "url": "https://www.canarymedia.com/articles/geothermal/fervo-google-deal-next-gen-geothermal"},
+        {"headline": "Climate tech IPO market having best year since 2022: 153 exits in H1, $4.2B raised", "url": "https://netzeroinsights.com/resources/climate-ipo-pipeline-window-july-2026/"}
+      ]
+    }
+  ]
+}
