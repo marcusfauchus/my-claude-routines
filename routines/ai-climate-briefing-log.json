@@ -1,0 +1,25 @@
+{
+  "description": "Log of article URLs already sent in the AI & Climate Tech briefing Slack DM, keyed by send date. Used to avoid repeating stories in future runs.",
+  "sent": [
+    {
+      "date": "2026-09-28",
+      "urls": [
+        "https://techcrunch.com/2026/09/25/anthropic-to-pay-akamai-11-6-billion-over-seven-years-in-cloud-deal/",
+        "https://www.cnbc.com/2026/09/22/anthropic-openai-cheaper-ai-models.html",
+        "https://www.techrepublic.com/article/news-google-openai-anthropic-ai-safety-standards-body/",
+        "https://www.bloomberg.com/news/articles/2026-09-22/alibaba-unveils-ai-chip-to-drive-20gw-of-data-centers-by-2032",
+        "https://www.barchart.com/story/news/2266627/intel-sets-sights-on-nvidia-and-amd-with-upcoming-ai-data-center-chip-launch-by-year-end",
+        "https://the-decoder.com/alibaba-launches-qwen-audio-3-1-with-five-new-models-and-slashes-ai-audio-prices-by-up-to-95-percent/",
+        "https://www.originbrief.app/en/reports/venture-capital-startup-funding/2026-09-28/weekly",
+        "https://techcrunch.com/2026/09/21/kairos-power-gets-up-to-100m-from-samsung-group-to-build-nuclear-reactor-for-google/",
+        "https://www.globenewswire.com/news-release/2026/09/21/3365616/0/en/form-energy-announces-closing-of-270m-credit-facility.html",
+        "https://www.morganstanley.com/press-releases/msim-1gt-leads-series-e-funding-for-amber-electric",
+        "https://fortune.com/2026/09/23/climate-tech-vc-fundraising-is-down-almost-40-but-ai-is-driving-deals/",
+        "https://impactalpha.com/the-weeks-dealflow-september-25-2026/",
+        "https://www.businesswire.com/news/home/20260923848561/en/ONE-Nuclear-Energy-LLC-and-Hennessy-Capital-Investment-Corp.-VII-Announce-Closing-of-Business-Combination",
+        "https://holtecinternational.com/hh-41-19/",
+        "https://www.sec.gov/Archives/edgar/data/0002023676/000121390026101025/ea0305900-425_nucube.htm"
+      ]
+    }
+  ]
+}
